@@ -9,6 +9,9 @@ public class Practicum {
         int daysBeforeSalary = scanner.nextInt();
 
 
+        Converter converter = new Converter(94.8,103.8,13.1);
+
+
         while (true) {
             printMenu();
             int command = scanner.nextInt();
@@ -17,6 +20,7 @@ public class Practicum {
                 System.out.println("Ваши сбережения: " + moneyBeforeSalary + " RUB");
                 System.out.println("В какую валюту хотите конвертировать? Доступные варианты: 1 - USD, 2 - EUR, 3 - CNY.");
                 int currency = scanner.nextInt();
+                converter.convert(moneyBeforeSalary, currency);
             } else if (command == 2) {
 
             } else if (command == 3) {
