@@ -10,7 +10,7 @@ public class Practicum {
 
 
         Converter converter = new Converter(94.8,103.8,13.1);
-
+        DinnerAdvisor dinnerAdvisor = new DinnerAdvisor();
 
         while (true) {
             printMenu();
@@ -22,7 +22,7 @@ public class Practicum {
                 int currency = scanner.nextInt();
                 converter.convert(moneyBeforeSalary, currency);
             } else if (command == 2) {
-
+                dinnerAdvisor.getAdvice(moneyBeforeSalary, daysBeforeSalary);
             } else if (command == 3) {
                 System.out.println("Введите размер траты:");
                 double expense = scanner.nextDouble();
